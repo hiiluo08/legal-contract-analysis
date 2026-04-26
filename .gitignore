@@ -1,0 +1,50 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ============================================================
+# Large model & library files (tải thủ công, không push lên git)
+# ============================================================
+
+# PhoBERT weights (515 MB) — tải từ HuggingFace: vinai/phobert-base
+models/intent/phobert/model.safetensors
+models/intent/phobert/pytorch_model.bin
+
+# Trained sklearn models (regenerate bằng run_pipeline.py)
+models/intent/tfidf_lr.pkl
+models/intent/svm.pkl
+
+# VnCoreNLP — tải từ https://github.com/vncorenlp/VnCoreNLP
+lib/VnCoreNLP/VnCoreNLP-1.2.jar
+lib/VnCoreNLP/models/
+
+# ============================================================
+# Pipeline output (regenerate bằng run_pipeline.py)
+# ============================================================
+output/*
+!output/.gitkeep
+
+# ============================================================
+# IDE & OS
+# ============================================================
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# ============================================================
+# Claude Code local settings
+# ============================================================
+.claude/settings.local.json

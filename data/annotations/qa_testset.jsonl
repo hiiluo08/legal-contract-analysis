@@ -1,0 +1,25 @@
+{"qid": 1, "question": "Khi nào Bên B bị phạt?", "expected_intent": null, "expected_agent": "Bên B", "expected_clause_keywords": ["phạt"], "expected_time_query": true}
+{"qid": 2, "question": "Hợp đồng chấm dứt khi nào?", "expected_intent": "Termination Condition", "expected_agent": null, "expected_clause_keywords": ["chấm dứt"], "expected_time_query": true}
+{"qid": 3, "question": "Bao giờ Bên A có quyền chấm dứt hợp đồng?", "expected_intent": "Termination Condition", "expected_agent": "Bên A", "expected_clause_keywords": ["chấm dứt"], "expected_time_query": true}
+{"qid": 4, "question": "Khi nào Bên B phải thanh toán đầy đủ?", "expected_intent": "Obligation", "expected_agent": "Bên B", "expected_clause_keywords": ["thanh toán"], "expected_time_query": true}
+{"qid": 5, "question": "Đến ngày nào Bên B phải nộp phí?", "expected_intent": "Obligation", "expected_agent": "Bên B", "expected_clause_keywords": ["phí"], "expected_time_query": true}
+{"qid": 6, "question": "Ai phải nộp phí bảo hiểm?", "expected_intent": "Obligation", "expected_agent": null, "expected_clause_keywords": ["phí"], "expected_time_query": false}
+{"qid": 7, "question": "Bên nào có quyền chấm dứt hợp đồng?", "expected_intent": "Termination Condition", "expected_agent": null, "expected_clause_keywords": ["chấm dứt"], "expected_time_query": false}
+{"qid": 8, "question": "Ai chịu trách nhiệm bảo mật thông tin?", "expected_intent": null, "expected_agent": null, "expected_clause_keywords": ["thông tin"], "expected_time_query": false}
+{"qid": 9, "question": "Ai phải bồi thường thiệt hại?", "expected_intent": "Obligation", "expected_agent": null, "expected_clause_keywords": ["phải"], "expected_time_query": false}
+{"qid": 10, "question": "Bên nào được phép cho thuê lại thiết bị?", "expected_intent": "Right", "expected_agent": null, "expected_clause_keywords": ["thiết bị"], "expected_time_query": false}
+{"qid": 11, "question": "Điều gì xảy ra khi chậm thanh toán?", "expected_intent": null, "expected_agent": null, "expected_clause_keywords": ["thanh toán"], "expected_time_query": false}
+{"qid": 12, "question": "Mức phạt vi phạm hợp đồng là bao nhiêu?", "expected_intent": null, "expected_agent": null, "expected_clause_keywords": ["phạt"], "expected_time_query": false}
+{"qid": 13, "question": "Quyền của Bên A là gì?", "expected_intent": null, "expected_agent": "Bên A", "expected_clause_keywords": ["quyền"], "expected_time_query": false}
+{"qid": 14, "question": "Nghĩa vụ của Bên B là gì?", "expected_intent": "Obligation", "expected_agent": "Bên B", "expected_clause_keywords": ["nghĩa vụ"], "expected_time_query": false}
+{"qid": 15, "question": "Điều kiện chấm dứt hợp đồng là gì?", "expected_intent": "Termination Condition", "expected_agent": null, "expected_clause_keywords": ["chấm dứt"], "expected_time_query": false}
+{"qid": 16, "question": "Bên B có được phép cho thuê lại thiết bị không?", "expected_intent": "Right", "expected_agent": "Bên B", "expected_clause_keywords": ["thiết bị"], "expected_time_query": false}
+{"qid": 17, "question": "Bên A có phải bồi thường không?", "expected_intent": "Obligation", "expected_agent": "Bên A", "expected_clause_keywords": ["phải"], "expected_time_query": false}
+{"qid": 18, "question": "Bên B phải làm gì khi chấm dứt hợp đồng?", "expected_intent": "Termination Condition", "expected_agent": "Bên B", "expected_clause_keywords": ["chấm dứt"], "expected_time_query": false}
+{"qid": 19, "question": "Bên A có được đơn phương chấm dứt hợp đồng không?", "expected_intent": "Termination Condition", "expected_agent": "Bên A", "expected_clause_keywords": ["chấm dứt"], "expected_time_query": false}
+{"qid": 20, "question": "Bên B có thể bán ngoài giá niêm yết không?", "expected_intent": null, "expected_agent": "Bên B", "expected_clause_keywords": ["niêm yết"], "expected_time_query": false}
+{"qid": 21, "question": "Nếu vi phạm bảo mật thì xử lý thế nào?", "expected_intent": null, "expected_agent": null, "expected_clause_keywords": ["bảo mật"], "expected_time_query": false}
+{"qid": 22, "question": "Trường hợp bất khả kháng thì xử lý ra sao?", "expected_intent": null, "expected_agent": null, "expected_clause_keywords": ["bất khả kháng"], "expected_time_query": false}
+{"qid": 23, "question": "Thanh toán chậm có bị phạt không?", "expected_intent": null, "expected_agent": null, "expected_clause_keywords": ["phạt"], "expected_time_query": false}
+{"qid": 24, "question": "Bên A có quyền kiểm tra không?", "expected_intent": "Right", "expected_agent": "Bên A", "expected_clause_keywords": ["kiểm tra"], "expected_time_query": false}
+{"qid": 25, "question": "Bên B không được làm gì?", "expected_intent": "Prohibition", "expected_agent": "Bên B", "expected_clause_keywords": ["không được"], "expected_time_query": false}

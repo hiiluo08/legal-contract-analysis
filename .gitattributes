@@ -1,0 +1,12 @@
+# Normalize line endings to LF in repo, checkout as-is on all platforms
+* text=auto eol=lf
+
+# Binary files — no line ending conversion
+*.pkl binary
+*.safetensors binary
+*.bin binary
+*.jar binary
+*.xz binary
+*.pdf binary
+*.png binary
+*.jpg binary

@@ -1,0 +1,12 @@
+raw_contracts_dir: data/raw/
+input_file: input/raw_contracts.txt
+output_dir: output/
+vncorenlp_path: lib/VnCoreNLP/
+ner_model_path: models/ner/
+intent_model_path: models/intent/
+log_file: output/pipeline_log.txt
+qa:
+  knowledge_base_path: output/qa_knowledge_base.json
+  testset_path: data/annotations/qa_testset.jsonl
+  eval_report_path: output/qa_eval_report.json
+  top_k: 5
