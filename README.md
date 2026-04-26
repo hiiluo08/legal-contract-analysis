@@ -44,6 +44,48 @@ legal-contract-analysis/
 
 ---
 
+## Sau khi clone — tải file thủ công
+
+Hai thư mục sau **không có trong repo** (quá lớn) và phải tải về trước khi chạy:
+
+### 1. VnCoreNLP — bắt buộc cho Assignment 1 & 2
+
+Tải bản release tại: [github.com/vncorenlp/VnCoreNLP/releases](https://github.com/vncorenlp/VnCoreNLP/releases)
+
+Giải nén và đặt đúng cấu trúc sau:
+
+```text
+lib/
+└── VnCoreNLP/
+    ├── VnCoreNLP-1.2.jar
+    └── models/
+        ├── dep/vi-dep.xz
+        ├── ner/vi-ner.xz
+        ├── ner/vi-pretrainedembeddings.xz
+        ├── ner/vi-500brownclusters.xz
+        ├── postagger/vi-tagger
+        └── wordsegmenter/wordsegmenter.rdr
+                         vi-vocab
+```
+
+### 2. PhoBERT weights — chỉ cần khi chạy `evaluate_intent.py`
+
+Tải file `model.safetensors` (~515 MB) từ HuggingFace:
+[huggingface.co/vinai/phobert-base](https://huggingface.co/vinai/phobert-base/resolve/main/model.safetensors)
+
+Đặt vào:
+
+```text
+models/
+└── intent/
+    └── phobert/
+        └── model.safetensors   ← đặt file tải về vào đây
+```
+
+> Các file config còn lại trong `models/intent/phobert/` (tokenizer, vocab, bpe.codes...) đã có sẵn trong repo.
+
+---
+
 ## Cài đặt
 
 **Yêu cầu**: Python 3.10+, Java 8+ (cho VnCoreNLP)
